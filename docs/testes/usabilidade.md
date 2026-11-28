@@ -124,3 +124,6 @@ As capturas mostram o resultado da criação do orçamento, incluindo subtotal, 
 2. Melhorar a localização e clareza das opções de aprovação e edição.
 3. Aprimorar mensagens de confirmação e validação para orientar o usuário após cada ação.
 
+GO (simulado) — No cenário fictício, todos os três participantes conseguiram concluir as tarefas principais, embora dois tenham precisado de orientação em algumas etapas. A decisão indica que o protótipo poderia seguir para uma próxima rodada de ajustes, priorizando os problemas encontrados.
+
+Esta conclusão é apenas ilustrativa e precisa ser substituída pela decisão baseada nos testes reais antes da entrega acadêmica.
