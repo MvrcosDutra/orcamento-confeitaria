@@ -23,10 +23,10 @@ preços e regras em um só lugar e produz orçamentos rápidos, padronizados e r
 | Criar orçamento com itens | 1 | ✅ Concluída |
 | Calcular valor do orçamento (regras de negócio) | 1 | ✅ Concluída |
 | Listar orçamentos | 1 | ✅ Concluída |
-| Editar / excluir produto | 2 | Em andamento |
-| Aprovar / recusar orçamento e expiração automática | 2 | Em andamento |
-| Autenticar atendente | 2 | Em andamento |
-| Buscar produto por nome/categoria | 2 | Em andamento |
+| Editar / excluir produto | 2 | ✅ Concluída |
+| Aprovar / recusar orçamento e expiração automática | 2 | ✅ Concluída |
+| Autenticar atendente | 2 | ✅ Concluída |
+| Buscar produto por nome/categoria | 2 | ✅ Concluída |
 
 Detalhes em [docs/requisitos/requisitos.md](docs/requisitos/requisitos.md) e
 [docs/backlog/backlog.md](docs/backlog/backlog.md).
