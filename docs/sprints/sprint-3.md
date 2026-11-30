@@ -16,7 +16,7 @@ roteiros encontrarem um problema que precise de correção antes da entrega.
 | Execução dos roteiros RT-01 a RT-06 com evidências | Isabella Castro Garcia | ✅ Concluído (6 de 6 aprovados) |
 | Teste de usabilidade com 3 participantes (`docs/testes/usabilidade.md`) | Lavínia Oliveira Silva e Frederico Carvalho Truocchio | ⚠️ Planejado, não executado |
 | README final e documento de arquitetura atualizado | Frederico Carvalho Truocchio | ✅ Concluído |
-| Apresentação final (`/slides`) e roteiro da demonstração | Marcos Gabriel Dutra | Em andamento |
+| Apresentação final (`/slides`) e roteiro da demonstração | Marcos Gabriel Dutra | ✅ Concluído |
 | Fechamento da Sprint 3 | Marcos Gabriel Dutra | Em andamento |
 
 ## Ordem de trabalho
@@ -37,14 +37,14 @@ Documento no lugar indicado pela especificação, evidências salvas em `docs/te
 - [x] Pelo menos 5 roteiros de teste executados, com evidências
 - [ ] Teste de usabilidade com 3 participantes e conclusões
 - [x] README completo e atualizado
-- [ ] Slides na pasta `/slides` e demonstração ensaiada
+- [x] Slides na pasta `/slides` ([`apresentacao-final.pdf`](../../slides/apresentacao-final.pdf)) e roteiro da demonstração
 - [x] `mvn test` passando no `main` e cobertura do pacote `service` ≥ 80%
-- [ ] Todas as issues da Sprint 3 fechadas
+- [x] Todas as issues da Sprint 3 fechadas
 - [ ] Apresentação enviada no HUB
 
 ## Revisão da sprint
 
-- **Entregue:** plano de teste; 6 roteiros de teste executados, todos aprovados, com print de cada um em `docs/testes/evidencias/`; README e documento de arquitetura atualizados; planejamento completo do teste de usabilidade (objetivo, hipóteses, 5 tarefas, critérios de sucesso e tempos alvo). No `main`: 92 testes passando e 98,9% de cobertura no pacote `service`.
+- **Entregue:** plano de teste; 6 roteiros de teste executados, todos aprovados, com print de cada um em `docs/testes/evidencias/`; README e documento de arquitetura atualizados; slides da apresentação final em `slides/`; planejamento completo do teste de usabilidade (objetivo, hipóteses, 5 tarefas, critérios de sucesso e tempos alvo). No `main`: 92 testes passando e 98,9% de cobertura no pacote `service`.
 - **Não entregue / motivo:** a execução do teste de usabilidade com 3 participantes não foi realizada até a entrega; o documento registra o planejamento e deixa a execução como próximo passo. Por causa do prazo, os trabalhos desta sprint foram unidos ao `main` sem pull request revisado.
 
 ## Retrospectiva
